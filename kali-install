@@ -1,0 +1,17 @@
+sudo apt update && sudo apt upgrade -y && sudo apt install -y flameshot ffuf keepass2 obsidian 7zip texlive-latex-recommended texlive-fonts-extra texlive-latex-extra pandoc p7zip-full xclip python3-venv seclists curl gobuster impacket-scripts nbtscan nikto nmap onesixtyone smbclient smbmap snmp tmux code-oss dirsearch stegseek enum4linux-ng
+
+
+# https://www.kali.org/docs/general-use/using-eol-python-versions/
+sudo apt install -y build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python3-openssl git
+
+curl https://pyenv.run | bash
+
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init --path)"\nfi' >> ~/.zshrc
+
+# need to restart shell here?
+exec $SHELL
+
+pyenv install 2.7.18
+pyenv global 2.7.18
