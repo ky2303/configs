@@ -1,4 +1,4 @@
-sudo apt update && sudo apt upgrade -y && sudo apt install -y flameshot ffuf keepass2 obsidian 7zip texlive-latex-recommended texlive-fonts-extra texlive-latex-extra pandoc p7zip-full xclip python3-venv seclists curl gobuster impacket-scripts nbtscan nikto nmap onesixtyone smbclient smbmap snmp tmux code-oss dirsearch stegseek enum4linux-ng
+sudo apt update && sudo apt upgrade -y && sudo apt install -y flameshot ffuf keepass2 obsidian 7zip texlive-latex-recommended texlive-fonts-extra texlive-latex-extra pandoc p7zip-full xclip python3-venv seclists curl gobuster impacket-scripts nbtscan nikto nmap onesixtyone smbclient smbmap snmp tmux code-oss dirsearch stegseek enum4linux-ng bloodhound neo4j
 
 
 # https://www.kali.org/docs/general-use/using-eol-python-versions/
